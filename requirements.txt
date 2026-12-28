@@ -1,0 +1,13 @@
+simpy
+numpy
+pandas
+scikit-learn
+lightgbm
+optuna
+fastapi
+uvicorn
+pydantic
+streamlit
+plotly
+requests
+pytest

@@ -247,3 +247,7 @@ The test suite covers:
 ## Notes
 
 This repository is a simulation and decision-support prototype. The forecaster is trained on synthetic historical data, and the warehouse behavior uses modeled distributions rather than live SAP EWM telemetry. Results should therefore be validated against real operational data before making production decisions.
+
+## License
+
+Copyright (c) 2026 Computationalbiostar. The code is released under the [MIT License](LICENSE).
